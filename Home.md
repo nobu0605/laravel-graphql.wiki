@@ -1,1 +1,1 @@
-Welcome to the laravel-graphql wiki!
+Laravel Framework 10.4.1
